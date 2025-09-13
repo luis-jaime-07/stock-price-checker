@@ -1,0 +1,21 @@
+{
+  "name": "stock-price-checker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chai": "4.3.10",
+    "chai-http": "^4.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "helmet": "^7.2.0",
+    "mocha": "^10.7.3",
+    "node-fetch": "^2.7.0"
+  }
+}
